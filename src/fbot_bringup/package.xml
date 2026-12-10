@@ -4,7 +4,7 @@
   <name>fbot_bringup</name>
   <version>0.0.0</version>
   <description>TODO: Package description</description>
-  <maintainer email="ardrab2003@gmail.com">ardra</maintainer>
+  <maintainer email="ardraxxxx@gmail.com">ardra</maintainer>
   <license>TODO: License declaration</license>
 
   <buildtool_depend>ament_cmake</buildtool_depend>
