@@ -1,0 +1,390 @@
+[0.077s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install']
+[0.077s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=16, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7350a3bad370>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7350a3b7ffb0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7350a3b7ffb0>>, mixin_verb=('build',))
+[0.104s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.104s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.104s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.104s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.104s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.104s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.104s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/ardra/visual_odom_ws'
+[0.105s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.105s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.105s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.105s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.105s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.105s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.105s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.105s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.105s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.122s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.122s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.122s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(src/fbot_bringup) by extensions ['ignore', 'ignore_ament_install']
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(src/fbot_bringup) by extension 'ignore'
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(src/fbot_bringup) by extension 'ignore_ament_install'
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(src/fbot_bringup) by extensions ['colcon_pkg']
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(src/fbot_bringup) by extension 'colcon_pkg'
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(src/fbot_bringup) by extensions ['colcon_meta']
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(src/fbot_bringup) by extension 'colcon_meta'
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(src/fbot_bringup) by extensions ['ros']
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(src/fbot_bringup) by extension 'ros'
+[0.125s] DEBUG:colcon.colcon_core.package_identification:Package 'src/fbot_bringup' with type 'ros.ament_cmake' and name 'fbot_bringup'
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(src/fbot_description) by extensions ['ignore', 'ignore_ament_install']
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(src/fbot_description) by extension 'ignore'
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(src/fbot_description) by extension 'ignore_ament_install'
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(src/fbot_description) by extensions ['colcon_pkg']
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(src/fbot_description) by extension 'colcon_pkg'
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(src/fbot_description) by extensions ['colcon_meta']
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(src/fbot_description) by extension 'colcon_meta'
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(src/fbot_description) by extensions ['ros']
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(src/fbot_description) by extension 'ros'
+[0.126s] DEBUG:colcon.colcon_core.package_identification:Package 'src/fbot_description' with type 'ros.ament_cmake' and name 'fbot_description'
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(src/fbot_gazebo) by extensions ['ignore', 'ignore_ament_install']
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(src/fbot_gazebo) by extension 'ignore'
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(src/fbot_gazebo) by extension 'ignore_ament_install'
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(src/fbot_gazebo) by extensions ['colcon_pkg']
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(src/fbot_gazebo) by extension 'colcon_pkg'
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(src/fbot_gazebo) by extensions ['colcon_meta']
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(src/fbot_gazebo) by extension 'colcon_meta'
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(src/fbot_gazebo) by extensions ['ros']
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(src/fbot_gazebo) by extension 'ros'
+[0.127s] DEBUG:colcon.colcon_core.package_identification:Package 'src/fbot_gazebo' with type 'ros.ament_cmake' and name 'fbot_gazebo'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(src/fbot_localization) by extensions ['ignore', 'ignore_ament_install']
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(src/fbot_localization) by extension 'ignore'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(src/fbot_localization) by extension 'ignore_ament_install'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(src/fbot_localization) by extensions ['colcon_pkg']
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(src/fbot_localization) by extension 'colcon_pkg'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(src/fbot_localization) by extensions ['colcon_meta']
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(src/fbot_localization) by extension 'colcon_meta'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(src/fbot_localization) by extensions ['ros']
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(src/fbot_localization) by extension 'ros'
+[0.127s] DEBUG:colcon.colcon_core.package_identification:Package 'src/fbot_localization' with type 'ros.ament_cmake' and name 'fbot_localization'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(src/fbot_visual_odometry) by extensions ['ignore', 'ignore_ament_install']
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(src/fbot_visual_odometry) by extension 'ignore'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(src/fbot_visual_odometry) by extension 'ignore_ament_install'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(src/fbot_visual_odometry) by extensions ['colcon_pkg']
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(src/fbot_visual_odometry) by extension 'colcon_pkg'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(src/fbot_visual_odometry) by extensions ['colcon_meta']
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(src/fbot_visual_odometry) by extension 'colcon_meta'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(src/fbot_visual_odometry) by extensions ['ros']
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(src/fbot_visual_odometry) by extension 'ros'
+[0.128s] DEBUG:colcon.colcon_core.package_identification:Package 'src/fbot_visual_odometry' with type 'ros.ament_cmake' and name 'fbot_visual_odometry'
+[0.128s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.128s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.128s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.128s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.128s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.141s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.141s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.143s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 5 installed packages in /home/ardra/visual_odom_ws/install
+[0.143s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 10 installed packages in /home/ardra/cobot_ros2/install
+[0.144s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 7 installed packages in /home/ardra/ros_ws/install
+[0.144s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 5 installed packages in /home/ardra/ros2_ws/install
+[0.146s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 462 installed packages in /opt/ros/jazzy
+[0.147s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.189s] Level 5:colcon.colcon_core.verb:set package 'fbot_description' build argument 'cmake_args' from command line to 'None'
+[0.189s] Level 5:colcon.colcon_core.verb:set package 'fbot_description' build argument 'cmake_target' from command line to 'None'
+[0.189s] Level 5:colcon.colcon_core.verb:set package 'fbot_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.189s] Level 5:colcon.colcon_core.verb:set package 'fbot_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.189s] Level 5:colcon.colcon_core.verb:set package 'fbot_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.189s] Level 5:colcon.colcon_core.verb:set package 'fbot_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.189s] Level 5:colcon.colcon_core.verb:set package 'fbot_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.189s] Level 5:colcon.colcon_core.verb:set package 'fbot_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.189s] Level 5:colcon.colcon_core.verb:set package 'fbot_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.189s] DEBUG:colcon.colcon_core.verb:Building package 'fbot_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ardra/visual_odom_ws/build/fbot_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ardra/visual_odom_ws/install/fbot_description', 'merge_install': False, 'path': '/home/ardra/visual_odom_ws/src/fbot_description', 'symlink_install': True, 'test_result_base': None}
+[0.189s] Level 5:colcon.colcon_core.verb:set package 'fbot_localization' build argument 'cmake_args' from command line to 'None'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'fbot_localization' build argument 'cmake_target' from command line to 'None'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'fbot_localization' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'fbot_localization' build argument 'cmake_clean_cache' from command line to 'False'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'fbot_localization' build argument 'cmake_clean_first' from command line to 'False'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'fbot_localization' build argument 'cmake_force_configure' from command line to 'False'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'fbot_localization' build argument 'ament_cmake_args' from command line to 'None'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'fbot_localization' build argument 'catkin_cmake_args' from command line to 'None'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'fbot_localization' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.190s] DEBUG:colcon.colcon_core.verb:Building package 'fbot_localization' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ardra/visual_odom_ws/build/fbot_localization', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ardra/visual_odom_ws/install/fbot_localization', 'merge_install': False, 'path': '/home/ardra/visual_odom_ws/src/fbot_localization', 'symlink_install': True, 'test_result_base': None}
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'fbot_visual_odometry' build argument 'cmake_args' from command line to 'None'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'fbot_visual_odometry' build argument 'cmake_target' from command line to 'None'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'fbot_visual_odometry' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'fbot_visual_odometry' build argument 'cmake_clean_cache' from command line to 'False'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'fbot_visual_odometry' build argument 'cmake_clean_first' from command line to 'False'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'fbot_visual_odometry' build argument 'cmake_force_configure' from command line to 'False'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'fbot_visual_odometry' build argument 'ament_cmake_args' from command line to 'None'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'fbot_visual_odometry' build argument 'catkin_cmake_args' from command line to 'None'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'fbot_visual_odometry' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.190s] DEBUG:colcon.colcon_core.verb:Building package 'fbot_visual_odometry' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ardra/visual_odom_ws/build/fbot_visual_odometry', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ardra/visual_odom_ws/install/fbot_visual_odometry', 'merge_install': False, 'path': '/home/ardra/visual_odom_ws/src/fbot_visual_odometry', 'symlink_install': True, 'test_result_base': None}
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'fbot_gazebo' build argument 'cmake_args' from command line to 'None'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'fbot_gazebo' build argument 'cmake_target' from command line to 'None'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'fbot_gazebo' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'fbot_gazebo' build argument 'cmake_clean_cache' from command line to 'False'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'fbot_gazebo' build argument 'cmake_clean_first' from command line to 'False'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'fbot_gazebo' build argument 'cmake_force_configure' from command line to 'False'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'fbot_gazebo' build argument 'ament_cmake_args' from command line to 'None'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'fbot_gazebo' build argument 'catkin_cmake_args' from command line to 'None'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'fbot_gazebo' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.190s] DEBUG:colcon.colcon_core.verb:Building package 'fbot_gazebo' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ardra/visual_odom_ws/build/fbot_gazebo', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ardra/visual_odom_ws/install/fbot_gazebo', 'merge_install': False, 'path': '/home/ardra/visual_odom_ws/src/fbot_gazebo', 'symlink_install': True, 'test_result_base': None}
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'fbot_bringup' build argument 'cmake_args' from command line to 'None'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'fbot_bringup' build argument 'cmake_target' from command line to 'None'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'fbot_bringup' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'fbot_bringup' build argument 'cmake_clean_cache' from command line to 'False'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'fbot_bringup' build argument 'cmake_clean_first' from command line to 'False'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'fbot_bringup' build argument 'cmake_force_configure' from command line to 'False'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'fbot_bringup' build argument 'ament_cmake_args' from command line to 'None'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'fbot_bringup' build argument 'catkin_cmake_args' from command line to 'None'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'fbot_bringup' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.191s] DEBUG:colcon.colcon_core.verb:Building package 'fbot_bringup' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ardra/visual_odom_ws/build/fbot_bringup', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ardra/visual_odom_ws/install/fbot_bringup', 'merge_install': False, 'path': '/home/ardra/visual_odom_ws/src/fbot_bringup', 'symlink_install': True, 'test_result_base': None}
+[0.191s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.191s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.191s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ardra/visual_odom_ws/src/fbot_description' with build type 'ament_cmake'
+[0.191s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ardra/visual_odom_ws/src/fbot_description'
+[0.193s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.193s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.193s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.197s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ardra/visual_odom_ws/src/fbot_localization' with build type 'ament_cmake'
+[0.197s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ardra/visual_odom_ws/src/fbot_localization'
+[0.197s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.197s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.201s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ardra/visual_odom_ws/src/fbot_visual_odometry' with build type 'ament_cmake'
+[0.201s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ardra/visual_odom_ws/src/fbot_visual_odometry'
+[0.201s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.201s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.208s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ardra/visual_odom_ws/build/fbot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ardra/visual_odom_ws/build/fbot_description -- -j16 -l16
+[0.210s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ardra/visual_odom_ws/build/fbot_localization': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ardra/visual_odom_ws/build/fbot_localization -- -j16 -l16
+[0.212s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ardra/visual_odom_ws/build/fbot_visual_odometry': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ardra/visual_odom_ws/build/fbot_visual_odometry -- -j16 -l16
+[0.239s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ardra/visual_odom_ws/build/fbot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ardra/visual_odom_ws/build/fbot_description -- -j16 -l16
+[0.245s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ardra/visual_odom_ws/build/fbot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ardra/visual_odom_ws/build/fbot_description
+[0.246s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ardra/visual_odom_ws/build/fbot_localization' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ardra/visual_odom_ws/build/fbot_localization -- -j16 -l16
+[0.246s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ardra/visual_odom_ws/build/fbot_localization': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ardra/visual_odom_ws/build/fbot_localization
+[0.247s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ardra/visual_odom_ws/build/fbot_visual_odometry' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ardra/visual_odom_ws/build/fbot_visual_odometry -- -j16 -l16
+[0.248s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ardra/visual_odom_ws/build/fbot_visual_odometry': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ardra/visual_odom_ws/build/fbot_visual_odometry
+[0.260s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(fbot_description)
+[0.260s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ardra/visual_odom_ws/build/fbot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ardra/visual_odom_ws/build/fbot_description
+[0.269s] Level 1:colcon.colcon_core.environment:checking '/home/ardra/visual_odom_ws/install/fbot_description' for CMake module files
+[0.269s] Level 1:colcon.colcon_core.environment:checking '/home/ardra/visual_odom_ws/install/fbot_description' for CMake config files
+[0.269s] Level 1:colcon.colcon_core.shell:create_environment_hook('fbot_description', 'cmake_prefix_path')
+[0.270s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ardra/visual_odom_ws/install/fbot_description/share/fbot_description/hook/cmake_prefix_path.ps1'
+[0.270s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ardra/visual_odom_ws/install/fbot_description/share/fbot_description/hook/cmake_prefix_path.dsv'
+[0.270s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ardra/visual_odom_ws/install/fbot_description/share/fbot_description/hook/cmake_prefix_path.sh'
+[0.271s] Level 1:colcon.colcon_core.environment:checking '/home/ardra/visual_odom_ws/install/fbot_description/bin'
+[0.271s] Level 1:colcon.colcon_core.environment:checking '/home/ardra/visual_odom_ws/install/fbot_description/lib/pkgconfig/fbot_description.pc'
+[0.271s] Level 1:colcon.colcon_core.environment:checking '/home/ardra/visual_odom_ws/install/fbot_description/lib/python3.12/site-packages'
+[0.271s] Level 1:colcon.colcon_core.environment:checking '/home/ardra/visual_odom_ws/install/fbot_description/bin'
+[0.271s] INFO:colcon.colcon_core.shell:Creating package script '/home/ardra/visual_odom_ws/install/fbot_description/share/fbot_description/package.ps1'
+[0.272s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ardra/visual_odom_ws/install/fbot_description/share/fbot_description/package.dsv'
+[0.272s] INFO:colcon.colcon_core.shell:Creating package script '/home/ardra/visual_odom_ws/install/fbot_description/share/fbot_description/package.sh'
+[0.273s] INFO:colcon.colcon_core.shell:Creating package script '/home/ardra/visual_odom_ws/install/fbot_description/share/fbot_description/package.bash'
+[0.273s] INFO:colcon.colcon_core.shell:Creating package script '/home/ardra/visual_odom_ws/install/fbot_description/share/fbot_description/package.zsh'
+[0.273s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ardra/visual_odom_ws/install/fbot_description/share/colcon-core/packages/fbot_description)
+[0.274s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(fbot_description)
+[0.274s] Level 1:colcon.colcon_core.environment:checking '/home/ardra/visual_odom_ws/install/fbot_description' for CMake module files
+[0.274s] Level 1:colcon.colcon_core.environment:checking '/home/ardra/visual_odom_ws/install/fbot_description' for CMake config files
+[0.274s] Level 1:colcon.colcon_core.shell:create_environment_hook('fbot_description', 'cmake_prefix_path')
+[0.274s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ardra/visual_odom_ws/install/fbot_description/share/fbot_description/hook/cmake_prefix_path.ps1'
+[0.274s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ardra/visual_odom_ws/install/fbot_description/share/fbot_description/hook/cmake_prefix_path.dsv'
+[0.275s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ardra/visual_odom_ws/install/fbot_description/share/fbot_description/hook/cmake_prefix_path.sh'
+[0.275s] Level 1:colcon.colcon_core.environment:checking '/home/ardra/visual_odom_ws/install/fbot_description/bin'
+[0.275s] Level 1:colcon.colcon_core.environment:checking '/home/ardra/visual_odom_ws/install/fbot_description/lib/pkgconfig/fbot_description.pc'
+[0.275s] Level 1:colcon.colcon_core.environment:checking '/home/ardra/visual_odom_ws/install/fbot_description/lib/python3.12/site-packages'
+[0.275s] Level 1:colcon.colcon_core.environment:checking '/home/ardra/visual_odom_ws/install/fbot_description/bin'
+[0.276s] INFO:colcon.colcon_core.shell:Creating package script '/home/ardra/visual_odom_ws/install/fbot_description/share/fbot_description/package.ps1'
+[0.276s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ardra/visual_odom_ws/install/fbot_description/share/fbot_description/package.dsv'
+[0.276s] INFO:colcon.colcon_core.shell:Creating package script '/home/ardra/visual_odom_ws/install/fbot_description/share/fbot_description/package.sh'
+[0.276s] INFO:colcon.colcon_core.shell:Creating package script '/home/ardra/visual_odom_ws/install/fbot_description/share/fbot_description/package.bash'
+[0.277s] INFO:colcon.colcon_core.shell:Creating package script '/home/ardra/visual_odom_ws/install/fbot_description/share/fbot_description/package.zsh'
+[0.277s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ardra/visual_odom_ws/install/fbot_description/share/colcon-core/packages/fbot_description)
+[0.277s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ardra/visual_odom_ws/src/fbot_gazebo' with build type 'ament_cmake'
+[0.277s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ardra/visual_odom_ws/src/fbot_gazebo'
+[0.277s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.277s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.282s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(fbot_localization)
+[0.282s] Level 1:colcon.colcon_core.environment:checking '/home/ardra/visual_odom_ws/install/fbot_localization' for CMake module files
+[0.282s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ardra/visual_odom_ws/build/fbot_localization' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ardra/visual_odom_ws/build/fbot_localization
+[0.283s] Level 1:colcon.colcon_core.environment:checking '/home/ardra/visual_odom_ws/install/fbot_localization' for CMake config files
+[0.283s] Level 1:colcon.colcon_core.shell:create_environment_hook('fbot_localization', 'cmake_prefix_path')
+[0.283s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ardra/visual_odom_ws/install/fbot_localization/share/fbot_localization/hook/cmake_prefix_path.ps1'
+[0.283s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ardra/visual_odom_ws/install/fbot_localization/share/fbot_localization/hook/cmake_prefix_path.dsv'
+[0.283s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ardra/visual_odom_ws/install/fbot_localization/share/fbot_localization/hook/cmake_prefix_path.sh'
+[0.284s] Level 1:colcon.colcon_core.environment:checking '/home/ardra/visual_odom_ws/install/fbot_localization/bin'
+[0.284s] Level 1:colcon.colcon_core.environment:checking '/home/ardra/visual_odom_ws/install/fbot_localization/lib/pkgconfig/fbot_localization.pc'
+[0.284s] Level 1:colcon.colcon_core.environment:checking '/home/ardra/visual_odom_ws/install/fbot_localization/lib/python3.12/site-packages'
+[0.284s] Level 1:colcon.colcon_core.environment:checking '/home/ardra/visual_odom_ws/install/fbot_localization/bin'
+[0.284s] INFO:colcon.colcon_core.shell:Creating package script '/home/ardra/visual_odom_ws/install/fbot_localization/share/fbot_localization/package.ps1'
+[0.285s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ardra/visual_odom_ws/install/fbot_localization/share/fbot_localization/package.dsv'
+[0.285s] INFO:colcon.colcon_core.shell:Creating package script '/home/ardra/visual_odom_ws/install/fbot_localization/share/fbot_localization/package.sh'
+[0.285s] INFO:colcon.colcon_core.shell:Creating package script '/home/ardra/visual_odom_ws/install/fbot_localization/share/fbot_localization/package.bash'
+[0.285s] INFO:colcon.colcon_core.shell:Creating package script '/home/ardra/visual_odom_ws/install/fbot_localization/share/fbot_localization/package.zsh'
+[0.285s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ardra/visual_odom_ws/install/fbot_localization/share/colcon-core/packages/fbot_localization)
+[0.286s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(fbot_localization)
+[0.286s] Level 1:colcon.colcon_core.environment:checking '/home/ardra/visual_odom_ws/install/fbot_localization' for CMake module files
+[0.286s] Level 1:colcon.colcon_core.environment:checking '/home/ardra/visual_odom_ws/install/fbot_localization' for CMake config files
+[0.286s] Level 1:colcon.colcon_core.shell:create_environment_hook('fbot_localization', 'cmake_prefix_path')
+[0.286s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ardra/visual_odom_ws/install/fbot_localization/share/fbot_localization/hook/cmake_prefix_path.ps1'
+[0.287s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ardra/visual_odom_ws/install/fbot_localization/share/fbot_localization/hook/cmake_prefix_path.dsv'
+[0.287s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ardra/visual_odom_ws/install/fbot_localization/share/fbot_localization/hook/cmake_prefix_path.sh'
+[0.287s] Level 1:colcon.colcon_core.environment:checking '/home/ardra/visual_odom_ws/install/fbot_localization/bin'
+[0.287s] Level 1:colcon.colcon_core.environment:checking '/home/ardra/visual_odom_ws/install/fbot_localization/lib/pkgconfig/fbot_localization.pc'
+[0.287s] Level 1:colcon.colcon_core.environment:checking '/home/ardra/visual_odom_ws/install/fbot_localization/lib/python3.12/site-packages'
+[0.287s] Level 1:colcon.colcon_core.environment:checking '/home/ardra/visual_odom_ws/install/fbot_localization/bin'
+[0.288s] INFO:colcon.colcon_core.shell:Creating package script '/home/ardra/visual_odom_ws/install/fbot_localization/share/fbot_localization/package.ps1'
+[0.288s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ardra/visual_odom_ws/install/fbot_localization/share/fbot_localization/package.dsv'
+[0.288s] INFO:colcon.colcon_core.shell:Creating package script '/home/ardra/visual_odom_ws/install/fbot_localization/share/fbot_localization/package.sh'
+[0.288s] INFO:colcon.colcon_core.shell:Creating package script '/home/ardra/visual_odom_ws/install/fbot_localization/share/fbot_localization/package.bash'
+[0.289s] INFO:colcon.colcon_core.shell:Creating package script '/home/ardra/visual_odom_ws/install/fbot_localization/share/fbot_localization/package.zsh'
+[0.289s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ardra/visual_odom_ws/install/fbot_localization/share/colcon-core/packages/fbot_localization)
+[0.289s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(fbot_visual_odometry)
+[0.289s] Level 1:colcon.colcon_core.environment:checking '/home/ardra/visual_odom_ws/install/fbot_visual_odometry' for CMake module files
+[0.290s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ardra/visual_odom_ws/build/fbot_visual_odometry' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ardra/visual_odom_ws/build/fbot_visual_odometry
+[0.290s] Level 1:colcon.colcon_core.environment:checking '/home/ardra/visual_odom_ws/install/fbot_visual_odometry' for CMake config files
+[0.290s] Level 1:colcon.colcon_core.shell:create_environment_hook('fbot_visual_odometry', 'cmake_prefix_path')
+[0.290s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ardra/visual_odom_ws/install/fbot_visual_odometry/share/fbot_visual_odometry/hook/cmake_prefix_path.ps1'
+[0.290s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ardra/visual_odom_ws/install/fbot_visual_odometry/share/fbot_visual_odometry/hook/cmake_prefix_path.dsv'
+[0.291s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ardra/visual_odom_ws/install/fbot_visual_odometry/share/fbot_visual_odometry/hook/cmake_prefix_path.sh'
+[0.291s] Level 1:colcon.colcon_core.environment:checking '/home/ardra/visual_odom_ws/install/fbot_visual_odometry/bin'
+[0.291s] Level 1:colcon.colcon_core.environment:checking '/home/ardra/visual_odom_ws/install/fbot_visual_odometry/lib/pkgconfig/fbot_visual_odometry.pc'
+[0.291s] Level 1:colcon.colcon_core.environment:checking '/home/ardra/visual_odom_ws/install/fbot_visual_odometry/lib/python3.12/site-packages'
+[0.292s] Level 1:colcon.colcon_core.environment:checking '/home/ardra/visual_odom_ws/install/fbot_visual_odometry/bin'
+[0.292s] INFO:colcon.colcon_core.shell:Creating package script '/home/ardra/visual_odom_ws/install/fbot_visual_odometry/share/fbot_visual_odometry/package.ps1'
+[0.292s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ardra/visual_odom_ws/install/fbot_visual_odometry/share/fbot_visual_odometry/package.dsv'
+[0.292s] INFO:colcon.colcon_core.shell:Creating package script '/home/ardra/visual_odom_ws/install/fbot_visual_odometry/share/fbot_visual_odometry/package.sh'
+[0.292s] INFO:colcon.colcon_core.shell:Creating package script '/home/ardra/visual_odom_ws/install/fbot_visual_odometry/share/fbot_visual_odometry/package.bash'
+[0.293s] INFO:colcon.colcon_core.shell:Creating package script '/home/ardra/visual_odom_ws/install/fbot_visual_odometry/share/fbot_visual_odometry/package.zsh'
+[0.293s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ardra/visual_odom_ws/install/fbot_visual_odometry/share/colcon-core/packages/fbot_visual_odometry)
+[0.293s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(fbot_visual_odometry)
+[0.293s] Level 1:colcon.colcon_core.environment:checking '/home/ardra/visual_odom_ws/install/fbot_visual_odometry' for CMake module files
+[0.294s] Level 1:colcon.colcon_core.environment:checking '/home/ardra/visual_odom_ws/install/fbot_visual_odometry' for CMake config files
+[0.294s] Level 1:colcon.colcon_core.shell:create_environment_hook('fbot_visual_odometry', 'cmake_prefix_path')
+[0.294s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ardra/visual_odom_ws/install/fbot_visual_odometry/share/fbot_visual_odometry/hook/cmake_prefix_path.ps1'
+[0.294s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ardra/visual_odom_ws/install/fbot_visual_odometry/share/fbot_visual_odometry/hook/cmake_prefix_path.dsv'
+[0.294s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ardra/visual_odom_ws/install/fbot_visual_odometry/share/fbot_visual_odometry/hook/cmake_prefix_path.sh'
+[0.295s] Level 1:colcon.colcon_core.environment:checking '/home/ardra/visual_odom_ws/install/fbot_visual_odometry/bin'
+[0.295s] Level 1:colcon.colcon_core.environment:checking '/home/ardra/visual_odom_ws/install/fbot_visual_odometry/lib/pkgconfig/fbot_visual_odometry.pc'
+[0.295s] Level 1:colcon.colcon_core.environment:checking '/home/ardra/visual_odom_ws/install/fbot_visual_odometry/lib/python3.12/site-packages'
+[0.295s] Level 1:colcon.colcon_core.environment:checking '/home/ardra/visual_odom_ws/install/fbot_visual_odometry/bin'
+[0.295s] INFO:colcon.colcon_core.shell:Creating package script '/home/ardra/visual_odom_ws/install/fbot_visual_odometry/share/fbot_visual_odometry/package.ps1'
+[0.296s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ardra/visual_odom_ws/install/fbot_visual_odometry/share/fbot_visual_odometry/package.dsv'
+[0.296s] INFO:colcon.colcon_core.shell:Creating package script '/home/ardra/visual_odom_ws/install/fbot_visual_odometry/share/fbot_visual_odometry/package.sh'
+[0.296s] INFO:colcon.colcon_core.shell:Creating package script '/home/ardra/visual_odom_ws/install/fbot_visual_odometry/share/fbot_visual_odometry/package.bash'
+[0.296s] INFO:colcon.colcon_core.shell:Creating package script '/home/ardra/visual_odom_ws/install/fbot_visual_odometry/share/fbot_visual_odometry/package.zsh'
+[0.296s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ardra/visual_odom_ws/install/fbot_visual_odometry/share/colcon-core/packages/fbot_visual_odometry)
+[0.299s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ardra/visual_odom_ws/build/fbot_gazebo': CMAKE_PREFIX_PATH=/home/ardra/visual_odom_ws/install/fbot_description:/home/ardra/visual_odom_ws/install/fbot_visual_odometry:/home/ardra/visual_odom_ws/install/fbot_bringup:/home/ardra/visual_odom_ws/install/fbot_localization:/home/ardra/visual_odom_ws/install/fbot_gazebo:/home/ardra/ros_ws/install/session_demo:/home/ardra/ros_ws/install/mobile_robot_description:/home/ardra/ros_ws/install/hello_pkg:/home/ardra/ros_ws/install/hello_dds:/home/ardra/ros_ws/install/first_node:/home/ardra/ros_ws/install/entri_bot_description:/home/ardra/ros_ws/install/debugging_demo:/home/ardra/ros2_ws/install/robot_bringup:/home/ardra/ros2_ws/install/mobile_robot_description:/home/ardra/ros2_ws/install/hello_pkg:/home/ardra/ros2_ws/install/hello_dds:/home/ardra/ros2_ws/install/advanced_demo:/home/ardra/cobot_ros2/install/yahboom_rosmaster:/home/ardra/cobot_ros2/install/yahboom_rosmaster_description:/home/ardra/cobot_ros2/install/ros2_fundementals_examples:/home/ardra/cobot_ros2/install/ros2_fundementals:/home/ardra/cobot_ros2/install/mycobot_ros2:/home/ardra/cobot_ros2/install/mycobot_system_tests:/home/ardra/cobot_ros2/install/mycobot_moveit_config:/home/ardra/cobot_ros2/install/mycobot_gazebo:/home/ardra/cobot_ros2/install/mycobot_description:/home/ardra/cobot_ros2/install/mycobot_bringup:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ardra/visual_odom_ws/build/fbot_gazebo -- -j16 -l16
+[0.324s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ardra/visual_odom_ws/build/fbot_gazebo' returned '0': CMAKE_PREFIX_PATH=/home/ardra/visual_odom_ws/install/fbot_description:/home/ardra/visual_odom_ws/install/fbot_visual_odometry:/home/ardra/visual_odom_ws/install/fbot_bringup:/home/ardra/visual_odom_ws/install/fbot_localization:/home/ardra/visual_odom_ws/install/fbot_gazebo:/home/ardra/ros_ws/install/session_demo:/home/ardra/ros_ws/install/mobile_robot_description:/home/ardra/ros_ws/install/hello_pkg:/home/ardra/ros_ws/install/hello_dds:/home/ardra/ros_ws/install/first_node:/home/ardra/ros_ws/install/entri_bot_description:/home/ardra/ros_ws/install/debugging_demo:/home/ardra/ros2_ws/install/robot_bringup:/home/ardra/ros2_ws/install/mobile_robot_description:/home/ardra/ros2_ws/install/hello_pkg:/home/ardra/ros2_ws/install/hello_dds:/home/ardra/ros2_ws/install/advanced_demo:/home/ardra/cobot_ros2/install/yahboom_rosmaster:/home/ardra/cobot_ros2/install/yahboom_rosmaster_description:/home/ardra/cobot_ros2/install/ros2_fundementals_examples:/home/ardra/cobot_ros2/install/ros2_fundementals:/home/ardra/cobot_ros2/install/mycobot_ros2:/home/ardra/cobot_ros2/install/mycobot_system_tests:/home/ardra/cobot_ros2/install/mycobot_moveit_config:/home/ardra/cobot_ros2/install/mycobot_gazebo:/home/ardra/cobot_ros2/install/mycobot_description:/home/ardra/cobot_ros2/install/mycobot_bringup:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ardra/visual_odom_ws/build/fbot_gazebo -- -j16 -l16
+[0.324s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ardra/visual_odom_ws/build/fbot_gazebo': CMAKE_PREFIX_PATH=/home/ardra/visual_odom_ws/install/fbot_description:/home/ardra/visual_odom_ws/install/fbot_visual_odometry:/home/ardra/visual_odom_ws/install/fbot_bringup:/home/ardra/visual_odom_ws/install/fbot_localization:/home/ardra/visual_odom_ws/install/fbot_gazebo:/home/ardra/ros_ws/install/session_demo:/home/ardra/ros_ws/install/mobile_robot_description:/home/ardra/ros_ws/install/hello_pkg:/home/ardra/ros_ws/install/hello_dds:/home/ardra/ros_ws/install/first_node:/home/ardra/ros_ws/install/entri_bot_description:/home/ardra/ros_ws/install/debugging_demo:/home/ardra/ros2_ws/install/robot_bringup:/home/ardra/ros2_ws/install/mobile_robot_description:/home/ardra/ros2_ws/install/hello_pkg:/home/ardra/ros2_ws/install/hello_dds:/home/ardra/ros2_ws/install/advanced_demo:/home/ardra/cobot_ros2/install/yahboom_rosmaster:/home/ardra/cobot_ros2/install/yahboom_rosmaster_description:/home/ardra/cobot_ros2/install/ros2_fundementals_examples:/home/ardra/cobot_ros2/install/ros2_fundementals:/home/ardra/cobot_ros2/install/mycobot_ros2:/home/ardra/cobot_ros2/install/mycobot_system_tests:/home/ardra/cobot_ros2/install/mycobot_moveit_config:/home/ardra/cobot_ros2/install/mycobot_gazebo:/home/ardra/cobot_ros2/install/mycobot_description:/home/ardra/cobot_ros2/install/mycobot_bringup:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ardra/visual_odom_ws/build/fbot_gazebo
+[0.344s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(fbot_gazebo)
+[0.345s] Level 1:colcon.colcon_core.environment:checking '/home/ardra/visual_odom_ws/install/fbot_gazebo' for CMake module files
+[0.345s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ardra/visual_odom_ws/build/fbot_gazebo' returned '0': CMAKE_PREFIX_PATH=/home/ardra/visual_odom_ws/install/fbot_description:/home/ardra/visual_odom_ws/install/fbot_visual_odometry:/home/ardra/visual_odom_ws/install/fbot_bringup:/home/ardra/visual_odom_ws/install/fbot_localization:/home/ardra/visual_odom_ws/install/fbot_gazebo:/home/ardra/ros_ws/install/session_demo:/home/ardra/ros_ws/install/mobile_robot_description:/home/ardra/ros_ws/install/hello_pkg:/home/ardra/ros_ws/install/hello_dds:/home/ardra/ros_ws/install/first_node:/home/ardra/ros_ws/install/entri_bot_description:/home/ardra/ros_ws/install/debugging_demo:/home/ardra/ros2_ws/install/robot_bringup:/home/ardra/ros2_ws/install/mobile_robot_description:/home/ardra/ros2_ws/install/hello_pkg:/home/ardra/ros2_ws/install/hello_dds:/home/ardra/ros2_ws/install/advanced_demo:/home/ardra/cobot_ros2/install/yahboom_rosmaster:/home/ardra/cobot_ros2/install/yahboom_rosmaster_description:/home/ardra/cobot_ros2/install/ros2_fundementals_examples:/home/ardra/cobot_ros2/install/ros2_fundementals:/home/ardra/cobot_ros2/install/mycobot_ros2:/home/ardra/cobot_ros2/install/mycobot_system_tests:/home/ardra/cobot_ros2/install/mycobot_moveit_config:/home/ardra/cobot_ros2/install/mycobot_gazebo:/home/ardra/cobot_ros2/install/mycobot_description:/home/ardra/cobot_ros2/install/mycobot_bringup:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ardra/visual_odom_ws/build/fbot_gazebo
+[0.346s] Level 1:colcon.colcon_core.environment:checking '/home/ardra/visual_odom_ws/install/fbot_gazebo' for CMake config files
+[0.346s] Level 1:colcon.colcon_core.shell:create_environment_hook('fbot_gazebo', 'cmake_prefix_path')
+[0.346s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ardra/visual_odom_ws/install/fbot_gazebo/share/fbot_gazebo/hook/cmake_prefix_path.ps1'
+[0.347s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ardra/visual_odom_ws/install/fbot_gazebo/share/fbot_gazebo/hook/cmake_prefix_path.dsv'
+[0.347s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ardra/visual_odom_ws/install/fbot_gazebo/share/fbot_gazebo/hook/cmake_prefix_path.sh'
+[0.348s] Level 1:colcon.colcon_core.environment:checking '/home/ardra/visual_odom_ws/install/fbot_gazebo/bin'
+[0.348s] Level 1:colcon.colcon_core.environment:checking '/home/ardra/visual_odom_ws/install/fbot_gazebo/lib/pkgconfig/fbot_gazebo.pc'
+[0.348s] Level 1:colcon.colcon_core.environment:checking '/home/ardra/visual_odom_ws/install/fbot_gazebo/lib/python3.12/site-packages'
+[0.349s] Level 1:colcon.colcon_core.environment:checking '/home/ardra/visual_odom_ws/install/fbot_gazebo/bin'
+[0.349s] INFO:colcon.colcon_core.shell:Creating package script '/home/ardra/visual_odom_ws/install/fbot_gazebo/share/fbot_gazebo/package.ps1'
+[0.350s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ardra/visual_odom_ws/install/fbot_gazebo/share/fbot_gazebo/package.dsv'
+[0.350s] INFO:colcon.colcon_core.shell:Creating package script '/home/ardra/visual_odom_ws/install/fbot_gazebo/share/fbot_gazebo/package.sh'
+[0.351s] INFO:colcon.colcon_core.shell:Creating package script '/home/ardra/visual_odom_ws/install/fbot_gazebo/share/fbot_gazebo/package.bash'
+[0.351s] INFO:colcon.colcon_core.shell:Creating package script '/home/ardra/visual_odom_ws/install/fbot_gazebo/share/fbot_gazebo/package.zsh'
+[0.352s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ardra/visual_odom_ws/install/fbot_gazebo/share/colcon-core/packages/fbot_gazebo)
+[0.352s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(fbot_gazebo)
+[0.353s] Level 1:colcon.colcon_core.environment:checking '/home/ardra/visual_odom_ws/install/fbot_gazebo' for CMake module files
+[0.353s] Level 1:colcon.colcon_core.environment:checking '/home/ardra/visual_odom_ws/install/fbot_gazebo' for CMake config files
+[0.354s] Level 1:colcon.colcon_core.shell:create_environment_hook('fbot_gazebo', 'cmake_prefix_path')
+[0.354s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ardra/visual_odom_ws/install/fbot_gazebo/share/fbot_gazebo/hook/cmake_prefix_path.ps1'
+[0.355s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ardra/visual_odom_ws/install/fbot_gazebo/share/fbot_gazebo/hook/cmake_prefix_path.dsv'
+[0.355s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ardra/visual_odom_ws/install/fbot_gazebo/share/fbot_gazebo/hook/cmake_prefix_path.sh'
+[0.356s] Level 1:colcon.colcon_core.environment:checking '/home/ardra/visual_odom_ws/install/fbot_gazebo/bin'
+[0.356s] Level 1:colcon.colcon_core.environment:checking '/home/ardra/visual_odom_ws/install/fbot_gazebo/lib/pkgconfig/fbot_gazebo.pc'
+[0.356s] Level 1:colcon.colcon_core.environment:checking '/home/ardra/visual_odom_ws/install/fbot_gazebo/lib/python3.12/site-packages'
+[0.357s] Level 1:colcon.colcon_core.environment:checking '/home/ardra/visual_odom_ws/install/fbot_gazebo/bin'
+[0.357s] INFO:colcon.colcon_core.shell:Creating package script '/home/ardra/visual_odom_ws/install/fbot_gazebo/share/fbot_gazebo/package.ps1'
+[0.357s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ardra/visual_odom_ws/install/fbot_gazebo/share/fbot_gazebo/package.dsv'
+[0.358s] INFO:colcon.colcon_core.shell:Creating package script '/home/ardra/visual_odom_ws/install/fbot_gazebo/share/fbot_gazebo/package.sh'
+[0.358s] INFO:colcon.colcon_core.shell:Creating package script '/home/ardra/visual_odom_ws/install/fbot_gazebo/share/fbot_gazebo/package.bash'
+[0.358s] INFO:colcon.colcon_core.shell:Creating package script '/home/ardra/visual_odom_ws/install/fbot_gazebo/share/fbot_gazebo/package.zsh'
+[0.359s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ardra/visual_odom_ws/install/fbot_gazebo/share/colcon-core/packages/fbot_gazebo)
+[0.359s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ardra/visual_odom_ws/src/fbot_bringup' with build type 'ament_cmake'
+[0.359s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ardra/visual_odom_ws/src/fbot_bringup'
+[0.360s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.360s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.369s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ardra/visual_odom_ws/build/fbot_bringup': CMAKE_PREFIX_PATH=/home/ardra/visual_odom_ws/install/fbot_gazebo:/home/ardra/visual_odom_ws/install/fbot_visual_odometry:/home/ardra/visual_odom_ws/install/fbot_localization:/home/ardra/visual_odom_ws/install/fbot_description:/home/ardra/visual_odom_ws/install/fbot_bringup:/home/ardra/ros_ws/install/session_demo:/home/ardra/ros_ws/install/mobile_robot_description:/home/ardra/ros_ws/install/hello_pkg:/home/ardra/ros_ws/install/hello_dds:/home/ardra/ros_ws/install/first_node:/home/ardra/ros_ws/install/entri_bot_description:/home/ardra/ros_ws/install/debugging_demo:/home/ardra/ros2_ws/install/robot_bringup:/home/ardra/ros2_ws/install/mobile_robot_description:/home/ardra/ros2_ws/install/hello_pkg:/home/ardra/ros2_ws/install/hello_dds:/home/ardra/ros2_ws/install/advanced_demo:/home/ardra/cobot_ros2/install/yahboom_rosmaster:/home/ardra/cobot_ros2/install/yahboom_rosmaster_description:/home/ardra/cobot_ros2/install/ros2_fundementals_examples:/home/ardra/cobot_ros2/install/ros2_fundementals:/home/ardra/cobot_ros2/install/mycobot_ros2:/home/ardra/cobot_ros2/install/mycobot_system_tests:/home/ardra/cobot_ros2/install/mycobot_moveit_config:/home/ardra/cobot_ros2/install/mycobot_gazebo:/home/ardra/cobot_ros2/install/mycobot_description:/home/ardra/cobot_ros2/install/mycobot_bringup:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ardra/visual_odom_ws/build/fbot_bringup -- -j16 -l16
+[0.403s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ardra/visual_odom_ws/build/fbot_bringup' returned '0': CMAKE_PREFIX_PATH=/home/ardra/visual_odom_ws/install/fbot_gazebo:/home/ardra/visual_odom_ws/install/fbot_visual_odometry:/home/ardra/visual_odom_ws/install/fbot_localization:/home/ardra/visual_odom_ws/install/fbot_description:/home/ardra/visual_odom_ws/install/fbot_bringup:/home/ardra/ros_ws/install/session_demo:/home/ardra/ros_ws/install/mobile_robot_description:/home/ardra/ros_ws/install/hello_pkg:/home/ardra/ros_ws/install/hello_dds:/home/ardra/ros_ws/install/first_node:/home/ardra/ros_ws/install/entri_bot_description:/home/ardra/ros_ws/install/debugging_demo:/home/ardra/ros2_ws/install/robot_bringup:/home/ardra/ros2_ws/install/mobile_robot_description:/home/ardra/ros2_ws/install/hello_pkg:/home/ardra/ros2_ws/install/hello_dds:/home/ardra/ros2_ws/install/advanced_demo:/home/ardra/cobot_ros2/install/yahboom_rosmaster:/home/ardra/cobot_ros2/install/yahboom_rosmaster_description:/home/ardra/cobot_ros2/install/ros2_fundementals_examples:/home/ardra/cobot_ros2/install/ros2_fundementals:/home/ardra/cobot_ros2/install/mycobot_ros2:/home/ardra/cobot_ros2/install/mycobot_system_tests:/home/ardra/cobot_ros2/install/mycobot_moveit_config:/home/ardra/cobot_ros2/install/mycobot_gazebo:/home/ardra/cobot_ros2/install/mycobot_description:/home/ardra/cobot_ros2/install/mycobot_bringup:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ardra/visual_odom_ws/build/fbot_bringup -- -j16 -l16
+[0.404s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ardra/visual_odom_ws/build/fbot_bringup': CMAKE_PREFIX_PATH=/home/ardra/visual_odom_ws/install/fbot_gazebo:/home/ardra/visual_odom_ws/install/fbot_visual_odometry:/home/ardra/visual_odom_ws/install/fbot_localization:/home/ardra/visual_odom_ws/install/fbot_description:/home/ardra/visual_odom_ws/install/fbot_bringup:/home/ardra/ros_ws/install/session_demo:/home/ardra/ros_ws/install/mobile_robot_description:/home/ardra/ros_ws/install/hello_pkg:/home/ardra/ros_ws/install/hello_dds:/home/ardra/ros_ws/install/first_node:/home/ardra/ros_ws/install/entri_bot_description:/home/ardra/ros_ws/install/debugging_demo:/home/ardra/ros2_ws/install/robot_bringup:/home/ardra/ros2_ws/install/mobile_robot_description:/home/ardra/ros2_ws/install/hello_pkg:/home/ardra/ros2_ws/install/hello_dds:/home/ardra/ros2_ws/install/advanced_demo:/home/ardra/cobot_ros2/install/yahboom_rosmaster:/home/ardra/cobot_ros2/install/yahboom_rosmaster_description:/home/ardra/cobot_ros2/install/ros2_fundementals_examples:/home/ardra/cobot_ros2/install/ros2_fundementals:/home/ardra/cobot_ros2/install/mycobot_ros2:/home/ardra/cobot_ros2/install/mycobot_system_tests:/home/ardra/cobot_ros2/install/mycobot_moveit_config:/home/ardra/cobot_ros2/install/mycobot_gazebo:/home/ardra/cobot_ros2/install/mycobot_description:/home/ardra/cobot_ros2/install/mycobot_bringup:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ardra/visual_odom_ws/build/fbot_bringup
+[0.421s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(fbot_bringup)
+[0.421s] Level 1:colcon.colcon_core.environment:checking '/home/ardra/visual_odom_ws/install/fbot_bringup' for CMake module files
+[0.422s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ardra/visual_odom_ws/build/fbot_bringup' returned '0': CMAKE_PREFIX_PATH=/home/ardra/visual_odom_ws/install/fbot_gazebo:/home/ardra/visual_odom_ws/install/fbot_visual_odometry:/home/ardra/visual_odom_ws/install/fbot_localization:/home/ardra/visual_odom_ws/install/fbot_description:/home/ardra/visual_odom_ws/install/fbot_bringup:/home/ardra/ros_ws/install/session_demo:/home/ardra/ros_ws/install/mobile_robot_description:/home/ardra/ros_ws/install/hello_pkg:/home/ardra/ros_ws/install/hello_dds:/home/ardra/ros_ws/install/first_node:/home/ardra/ros_ws/install/entri_bot_description:/home/ardra/ros_ws/install/debugging_demo:/home/ardra/ros2_ws/install/robot_bringup:/home/ardra/ros2_ws/install/mobile_robot_description:/home/ardra/ros2_ws/install/hello_pkg:/home/ardra/ros2_ws/install/hello_dds:/home/ardra/ros2_ws/install/advanced_demo:/home/ardra/cobot_ros2/install/yahboom_rosmaster:/home/ardra/cobot_ros2/install/yahboom_rosmaster_description:/home/ardra/cobot_ros2/install/ros2_fundementals_examples:/home/ardra/cobot_ros2/install/ros2_fundementals:/home/ardra/cobot_ros2/install/mycobot_ros2:/home/ardra/cobot_ros2/install/mycobot_system_tests:/home/ardra/cobot_ros2/install/mycobot_moveit_config:/home/ardra/cobot_ros2/install/mycobot_gazebo:/home/ardra/cobot_ros2/install/mycobot_description:/home/ardra/cobot_ros2/install/mycobot_bringup:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ardra/visual_odom_ws/build/fbot_bringup
+[0.422s] Level 1:colcon.colcon_core.environment:checking '/home/ardra/visual_odom_ws/install/fbot_bringup' for CMake config files
+[0.423s] Level 1:colcon.colcon_core.shell:create_environment_hook('fbot_bringup', 'cmake_prefix_path')
+[0.423s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ardra/visual_odom_ws/install/fbot_bringup/share/fbot_bringup/hook/cmake_prefix_path.ps1'
+[0.424s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ardra/visual_odom_ws/install/fbot_bringup/share/fbot_bringup/hook/cmake_prefix_path.dsv'
+[0.425s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ardra/visual_odom_ws/install/fbot_bringup/share/fbot_bringup/hook/cmake_prefix_path.sh'
+[0.426s] Level 1:colcon.colcon_core.environment:checking '/home/ardra/visual_odom_ws/install/fbot_bringup/bin'
+[0.426s] Level 1:colcon.colcon_core.environment:checking '/home/ardra/visual_odom_ws/install/fbot_bringup/lib/pkgconfig/fbot_bringup.pc'
+[0.426s] Level 1:colcon.colcon_core.environment:checking '/home/ardra/visual_odom_ws/install/fbot_bringup/lib/python3.12/site-packages'
+[0.426s] Level 1:colcon.colcon_core.environment:checking '/home/ardra/visual_odom_ws/install/fbot_bringup/bin'
+[0.427s] INFO:colcon.colcon_core.shell:Creating package script '/home/ardra/visual_odom_ws/install/fbot_bringup/share/fbot_bringup/package.ps1'
+[0.427s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ardra/visual_odom_ws/install/fbot_bringup/share/fbot_bringup/package.dsv'
+[0.428s] INFO:colcon.colcon_core.shell:Creating package script '/home/ardra/visual_odom_ws/install/fbot_bringup/share/fbot_bringup/package.sh'
+[0.428s] INFO:colcon.colcon_core.shell:Creating package script '/home/ardra/visual_odom_ws/install/fbot_bringup/share/fbot_bringup/package.bash'
+[0.429s] INFO:colcon.colcon_core.shell:Creating package script '/home/ardra/visual_odom_ws/install/fbot_bringup/share/fbot_bringup/package.zsh'
+[0.429s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ardra/visual_odom_ws/install/fbot_bringup/share/colcon-core/packages/fbot_bringup)
+[0.430s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(fbot_bringup)
+[0.430s] Level 1:colcon.colcon_core.environment:checking '/home/ardra/visual_odom_ws/install/fbot_bringup' for CMake module files
+[0.431s] Level 1:colcon.colcon_core.environment:checking '/home/ardra/visual_odom_ws/install/fbot_bringup' for CMake config files
+[0.431s] Level 1:colcon.colcon_core.shell:create_environment_hook('fbot_bringup', 'cmake_prefix_path')
+[0.431s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ardra/visual_odom_ws/install/fbot_bringup/share/fbot_bringup/hook/cmake_prefix_path.ps1'
+[0.432s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ardra/visual_odom_ws/install/fbot_bringup/share/fbot_bringup/hook/cmake_prefix_path.dsv'
+[0.432s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ardra/visual_odom_ws/install/fbot_bringup/share/fbot_bringup/hook/cmake_prefix_path.sh'
+[0.433s] Level 1:colcon.colcon_core.environment:checking '/home/ardra/visual_odom_ws/install/fbot_bringup/bin'
+[0.433s] Level 1:colcon.colcon_core.environment:checking '/home/ardra/visual_odom_ws/install/fbot_bringup/lib/pkgconfig/fbot_bringup.pc'
+[0.433s] Level 1:colcon.colcon_core.environment:checking '/home/ardra/visual_odom_ws/install/fbot_bringup/lib/python3.12/site-packages'
+[0.434s] Level 1:colcon.colcon_core.environment:checking '/home/ardra/visual_odom_ws/install/fbot_bringup/bin'
+[0.434s] INFO:colcon.colcon_core.shell:Creating package script '/home/ardra/visual_odom_ws/install/fbot_bringup/share/fbot_bringup/package.ps1'
+[0.435s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ardra/visual_odom_ws/install/fbot_bringup/share/fbot_bringup/package.dsv'
+[0.435s] INFO:colcon.colcon_core.shell:Creating package script '/home/ardra/visual_odom_ws/install/fbot_bringup/share/fbot_bringup/package.sh'
+[0.436s] INFO:colcon.colcon_core.shell:Creating package script '/home/ardra/visual_odom_ws/install/fbot_bringup/share/fbot_bringup/package.bash'
+[0.437s] INFO:colcon.colcon_core.shell:Creating package script '/home/ardra/visual_odom_ws/install/fbot_bringup/share/fbot_bringup/package.zsh'
+[0.437s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ardra/visual_odom_ws/install/fbot_bringup/share/colcon-core/packages/fbot_bringup)
+[0.437s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[0.437s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[0.437s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[0.437s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[0.443s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[0.443s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[0.443s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[0.459s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[0.459s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ardra/visual_odom_ws/install/local_setup.ps1'
+[0.460s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/ardra/visual_odom_ws/install/_local_setup_util_ps1.py'
+[0.460s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ardra/visual_odom_ws/install/setup.ps1'
+[0.462s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ardra/visual_odom_ws/install/local_setup.sh'
+[0.462s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/ardra/visual_odom_ws/install/_local_setup_util_sh.py'
+[0.463s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ardra/visual_odom_ws/install/setup.sh'
+[0.464s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ardra/visual_odom_ws/install/local_setup.bash'
+[0.464s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ardra/visual_odom_ws/install/setup.bash'
+[0.465s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ardra/visual_odom_ws/install/local_setup.zsh'
+[0.465s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ardra/visual_odom_ws/install/setup.zsh'

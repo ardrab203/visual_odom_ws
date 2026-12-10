@@ -1,0 +1,23 @@
+[0.012s] Invoking command in '/home/ardra/visual_odom_ws/build/fbot_localization': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ardra/visual_odom_ws/build/fbot_localization -- -j16 -l16
+[0.048s] Invoked command in '/home/ardra/visual_odom_ws/build/fbot_localization' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ardra/visual_odom_ws/build/fbot_localization -- -j16 -l16
+[0.049s] Invoking command in '/home/ardra/visual_odom_ws/build/fbot_localization': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ardra/visual_odom_ws/build/fbot_localization
+[0.054s] -- Install configuration: ""
+[0.054s] -- Execute custom install script
+[0.054s] -- Up-to-date symlink: /home/ardra/visual_odom_ws/install/fbot_localization/share/fbot_localization/config/ekf.yaml
+[0.054s] -- Up-to-date symlink: /home/ardra/visual_odom_ws/install/fbot_localization/share/fbot_localization/launch/ekf.launch.py
+[0.055s] -- Up-to-date symlink: /home/ardra/visual_odom_ws/install/fbot_localization/share/ament_index/resource_index/package_run_dependencies/fbot_localization
+[0.055s] -- Up-to-date symlink: /home/ardra/visual_odom_ws/install/fbot_localization/share/ament_index/resource_index/parent_prefix_path/fbot_localization
+[0.055s] -- Up-to-date symlink: /home/ardra/visual_odom_ws/install/fbot_localization/share/fbot_localization/environment/ament_prefix_path.sh
+[0.055s] -- Up-to-date symlink: /home/ardra/visual_odom_ws/install/fbot_localization/share/fbot_localization/environment/ament_prefix_path.dsv
+[0.055s] -- Up-to-date symlink: /home/ardra/visual_odom_ws/install/fbot_localization/share/fbot_localization/environment/path.sh
+[0.055s] -- Up-to-date symlink: /home/ardra/visual_odom_ws/install/fbot_localization/share/fbot_localization/environment/path.dsv
+[0.055s] -- Up-to-date symlink: /home/ardra/visual_odom_ws/install/fbot_localization/share/fbot_localization/local_setup.bash
+[0.055s] -- Up-to-date symlink: /home/ardra/visual_odom_ws/install/fbot_localization/share/fbot_localization/local_setup.sh
+[0.055s] -- Up-to-date symlink: /home/ardra/visual_odom_ws/install/fbot_localization/share/fbot_localization/local_setup.zsh
+[0.055s] -- Up-to-date symlink: /home/ardra/visual_odom_ws/install/fbot_localization/share/fbot_localization/local_setup.dsv
+[0.056s] -- Symlinking: /home/ardra/visual_odom_ws/install/fbot_localization/share/fbot_localization/package.dsv
+[0.062s] -- Up-to-date symlink: /home/ardra/visual_odom_ws/install/fbot_localization/share/ament_index/resource_index/packages/fbot_localization
+[0.062s] -- Up-to-date symlink: /home/ardra/visual_odom_ws/install/fbot_localization/share/fbot_localization/cmake/fbot_localizationConfig.cmake
+[0.062s] -- Up-to-date symlink: /home/ardra/visual_odom_ws/install/fbot_localization/share/fbot_localization/cmake/fbot_localizationConfig-version.cmake
+[0.062s] -- Up-to-date symlink: /home/ardra/visual_odom_ws/install/fbot_localization/share/fbot_localization/package.xml
+[0.085s] Invoked command in '/home/ardra/visual_odom_ws/build/fbot_localization' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ardra/visual_odom_ws/build/fbot_localization

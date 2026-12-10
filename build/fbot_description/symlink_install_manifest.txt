@@ -1,0 +1,16 @@
+/home/ardra/visual_odom_ws/install/fbot_description/share/fbot_description/urdf/robots/fbot.urdf.xacro
+/home/ardra/visual_odom_ws/install/fbot_description/share/ament_index/resource_index/package_run_dependencies/fbot_description
+/home/ardra/visual_odom_ws/install/fbot_description/share/ament_index/resource_index/parent_prefix_path/fbot_description
+/home/ardra/visual_odom_ws/install/fbot_description/share/fbot_description/environment/ament_prefix_path.sh
+/home/ardra/visual_odom_ws/install/fbot_description/share/fbot_description/environment/ament_prefix_path.dsv
+/home/ardra/visual_odom_ws/install/fbot_description/share/fbot_description/environment/path.sh
+/home/ardra/visual_odom_ws/install/fbot_description/share/fbot_description/environment/path.dsv
+/home/ardra/visual_odom_ws/install/fbot_description/share/fbot_description/local_setup.bash
+/home/ardra/visual_odom_ws/install/fbot_description/share/fbot_description/local_setup.sh
+/home/ardra/visual_odom_ws/install/fbot_description/share/fbot_description/local_setup.zsh
+/home/ardra/visual_odom_ws/install/fbot_description/share/fbot_description/local_setup.dsv
+/home/ardra/visual_odom_ws/install/fbot_description/share/fbot_description/package.dsv
+/home/ardra/visual_odom_ws/install/fbot_description/share/ament_index/resource_index/packages/fbot_description
+/home/ardra/visual_odom_ws/install/fbot_description/share/fbot_description/cmake/fbot_descriptionConfig.cmake
+/home/ardra/visual_odom_ws/install/fbot_description/share/fbot_description/cmake/fbot_descriptionConfig-version.cmake
+/home/ardra/visual_odom_ws/install/fbot_description/share/fbot_description/package.xml

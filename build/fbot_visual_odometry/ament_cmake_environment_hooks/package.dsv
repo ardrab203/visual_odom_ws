@@ -1,0 +1,4 @@
+source;share/fbot_visual_odometry/local_setup.bash
+source;share/fbot_visual_odometry/local_setup.dsv
+source;share/fbot_visual_odometry/local_setup.sh
+source;share/fbot_visual_odometry/local_setup.zsh

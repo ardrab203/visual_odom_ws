@@ -1,0 +1,18 @@
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /home/ardra/visual_odom_ws/install/fbot_description/share/fbot_description/urdf/robots/fbot.urdf.xacro
+-- Up-to-date symlink: /home/ardra/visual_odom_ws/install/fbot_description/share/ament_index/resource_index/package_run_dependencies/fbot_description
+-- Up-to-date symlink: /home/ardra/visual_odom_ws/install/fbot_description/share/ament_index/resource_index/parent_prefix_path/fbot_description
+-- Up-to-date symlink: /home/ardra/visual_odom_ws/install/fbot_description/share/fbot_description/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /home/ardra/visual_odom_ws/install/fbot_description/share/fbot_description/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /home/ardra/visual_odom_ws/install/fbot_description/share/fbot_description/environment/path.sh
+-- Up-to-date symlink: /home/ardra/visual_odom_ws/install/fbot_description/share/fbot_description/environment/path.dsv
+-- Up-to-date symlink: /home/ardra/visual_odom_ws/install/fbot_description/share/fbot_description/local_setup.bash
+-- Up-to-date symlink: /home/ardra/visual_odom_ws/install/fbot_description/share/fbot_description/local_setup.sh
+-- Up-to-date symlink: /home/ardra/visual_odom_ws/install/fbot_description/share/fbot_description/local_setup.zsh
+-- Up-to-date symlink: /home/ardra/visual_odom_ws/install/fbot_description/share/fbot_description/local_setup.dsv
+-- Symlinking: /home/ardra/visual_odom_ws/install/fbot_description/share/fbot_description/package.dsv
+-- Up-to-date symlink: /home/ardra/visual_odom_ws/install/fbot_description/share/ament_index/resource_index/packages/fbot_description
+-- Up-to-date symlink: /home/ardra/visual_odom_ws/install/fbot_description/share/fbot_description/cmake/fbot_descriptionConfig.cmake
+-- Up-to-date symlink: /home/ardra/visual_odom_ws/install/fbot_description/share/fbot_description/cmake/fbot_descriptionConfig-version.cmake
+-- Up-to-date symlink: /home/ardra/visual_odom_ws/install/fbot_description/share/fbot_description/package.xml

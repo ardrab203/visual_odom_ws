@@ -1,0 +1,22 @@
+[0.017s] Invoking command in '/home/ardra/visual_odom_ws/build/fbot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ardra/visual_odom_ws/build/fbot_description -- -j16 -l16
+[0.063s] Invoked command in '/home/ardra/visual_odom_ws/build/fbot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ardra/visual_odom_ws/build/fbot_description -- -j16 -l16
+[0.064s] Invoking command in '/home/ardra/visual_odom_ws/build/fbot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ardra/visual_odom_ws/build/fbot_description
+[0.070s] -- Install configuration: ""
+[0.070s] -- Execute custom install script
+[0.070s] -- Up-to-date symlink: /home/ardra/visual_odom_ws/install/fbot_description/share/fbot_description/urdf/robots/fbot.urdf.xacro
+[0.071s] -- Up-to-date symlink: /home/ardra/visual_odom_ws/install/fbot_description/share/ament_index/resource_index/package_run_dependencies/fbot_description
+[0.071s] -- Up-to-date symlink: /home/ardra/visual_odom_ws/install/fbot_description/share/ament_index/resource_index/parent_prefix_path/fbot_description
+[0.071s] -- Up-to-date symlink: /home/ardra/visual_odom_ws/install/fbot_description/share/fbot_description/environment/ament_prefix_path.sh
+[0.072s] -- Up-to-date symlink: /home/ardra/visual_odom_ws/install/fbot_description/share/fbot_description/environment/ament_prefix_path.dsv
+[0.072s] -- Up-to-date symlink: /home/ardra/visual_odom_ws/install/fbot_description/share/fbot_description/environment/path.sh
+[0.072s] -- Up-to-date symlink: /home/ardra/visual_odom_ws/install/fbot_description/share/fbot_description/environment/path.dsv
+[0.072s] -- Up-to-date symlink: /home/ardra/visual_odom_ws/install/fbot_description/share/fbot_description/local_setup.bash
+[0.072s] -- Up-to-date symlink: /home/ardra/visual_odom_ws/install/fbot_description/share/fbot_description/local_setup.sh
+[0.072s] -- Up-to-date symlink: /home/ardra/visual_odom_ws/install/fbot_description/share/fbot_description/local_setup.zsh
+[0.072s] -- Up-to-date symlink: /home/ardra/visual_odom_ws/install/fbot_description/share/fbot_description/local_setup.dsv
+[0.072s] -- Symlinking: /home/ardra/visual_odom_ws/install/fbot_description/share/fbot_description/package.dsv
+[0.082s] -- Up-to-date symlink: /home/ardra/visual_odom_ws/install/fbot_description/share/ament_index/resource_index/packages/fbot_description
+[0.083s] -- Up-to-date symlink: /home/ardra/visual_odom_ws/install/fbot_description/share/fbot_description/cmake/fbot_descriptionConfig.cmake
+[0.083s] -- Up-to-date symlink: /home/ardra/visual_odom_ws/install/fbot_description/share/fbot_description/cmake/fbot_descriptionConfig-version.cmake
+[0.083s] -- Up-to-date symlink: /home/ardra/visual_odom_ws/install/fbot_description/share/fbot_description/package.xml
+[0.084s] Invoked command in '/home/ardra/visual_odom_ws/build/fbot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ardra/visual_odom_ws/build/fbot_description

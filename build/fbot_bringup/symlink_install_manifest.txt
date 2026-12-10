@@ -1,0 +1,16 @@
+/home/ardra/visual_odom_ws/install/fbot_bringup/share/fbot_bringup/launch/sim.launch.py
+/home/ardra/visual_odom_ws/install/fbot_bringup/share/ament_index/resource_index/package_run_dependencies/fbot_bringup
+/home/ardra/visual_odom_ws/install/fbot_bringup/share/ament_index/resource_index/parent_prefix_path/fbot_bringup
+/home/ardra/visual_odom_ws/install/fbot_bringup/share/fbot_bringup/environment/ament_prefix_path.sh
+/home/ardra/visual_odom_ws/install/fbot_bringup/share/fbot_bringup/environment/ament_prefix_path.dsv
+/home/ardra/visual_odom_ws/install/fbot_bringup/share/fbot_bringup/environment/path.sh
+/home/ardra/visual_odom_ws/install/fbot_bringup/share/fbot_bringup/environment/path.dsv
+/home/ardra/visual_odom_ws/install/fbot_bringup/share/fbot_bringup/local_setup.bash
+/home/ardra/visual_odom_ws/install/fbot_bringup/share/fbot_bringup/local_setup.sh
+/home/ardra/visual_odom_ws/install/fbot_bringup/share/fbot_bringup/local_setup.zsh
+/home/ardra/visual_odom_ws/install/fbot_bringup/share/fbot_bringup/local_setup.dsv
+/home/ardra/visual_odom_ws/install/fbot_bringup/share/fbot_bringup/package.dsv
+/home/ardra/visual_odom_ws/install/fbot_bringup/share/ament_index/resource_index/packages/fbot_bringup
+/home/ardra/visual_odom_ws/install/fbot_bringup/share/fbot_bringup/cmake/fbot_bringupConfig.cmake
+/home/ardra/visual_odom_ws/install/fbot_bringup/share/fbot_bringup/cmake/fbot_bringupConfig-version.cmake
+/home/ardra/visual_odom_ws/install/fbot_bringup/share/fbot_bringup/package.xml

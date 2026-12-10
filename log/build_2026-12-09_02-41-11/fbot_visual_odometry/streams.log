@@ -1,0 +1,48 @@
+[0.013s] Invoking command in '/home/ardra/visual_odom_ws/build/fbot_visual_odometry': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/ardra/visual_odom_ws/src/fbot_visual_odometry -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ardra/visual_odom_ws/install/fbot_visual_odometry
+[0.100s] -- The C compiler identification is GNU 13.3.0
+[0.184s] -- The CXX compiler identification is GNU 13.3.0
+[0.198s] -- Detecting C compiler ABI info
+[0.280s] -- Detecting C compiler ABI info - done
+[0.287s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.288s] -- Detecting C compile features
+[0.288s] -- Detecting C compile features - done
+[0.296s] -- Detecting CXX compiler ABI info
+[0.381s] -- Detecting CXX compiler ABI info - done
+[0.388s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.388s] -- Detecting CXX compile features
+[0.389s] -- Detecting CXX compile features - done
+[0.396s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.546s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.629s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.679s] -- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[0.793s] -- Added test 'flake8' to check Python code syntax and style conventions
+[0.793s] -- Configured 'flake8' exclude dirs and/or files: 
+[0.793s] -- Added test 'lint_cmake' to check CMake code style
+[0.794s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[0.795s] -- Added test 'xmllint' to check XML markup files
+[0.797s] -- Configuring done (0.8s)
+[0.800s] -- Generating done (0.0s)
+[0.801s] -- Build files have been written to: /home/ardra/visual_odom_ws/build/fbot_visual_odometry
+[0.805s] Invoked command in '/home/ardra/visual_odom_ws/build/fbot_visual_odometry' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/ardra/visual_odom_ws/src/fbot_visual_odometry -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ardra/visual_odom_ws/install/fbot_visual_odometry
+[0.806s] Invoking command in '/home/ardra/visual_odom_ws/build/fbot_visual_odometry': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ardra/visual_odom_ws/build/fbot_visual_odometry -- -j16 -l16
+[0.846s] Invoked command in '/home/ardra/visual_odom_ws/build/fbot_visual_odometry' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ardra/visual_odom_ws/build/fbot_visual_odometry -- -j16 -l16
+[0.847s] Invoking command in '/home/ardra/visual_odom_ws/build/fbot_visual_odometry': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ardra/visual_odom_ws/build/fbot_visual_odometry
+[0.855s] -- Install configuration: ""
+[0.855s] -- Execute custom install script
+[0.855s] -- Symlinking: /home/ardra/visual_odom_ws/install/fbot_visual_odometry/share/fbot_visual_odometry/launch/vo.launch.py
+[0.865s] -- Symlinking: /home/ardra/visual_odom_ws/install/fbot_visual_odometry/share/ament_index/resource_index/package_run_dependencies/fbot_visual_odometry
+[0.874s] -- Symlinking: /home/ardra/visual_odom_ws/install/fbot_visual_odometry/share/ament_index/resource_index/parent_prefix_path/fbot_visual_odometry
+[0.881s] -- Symlinking: /home/ardra/visual_odom_ws/install/fbot_visual_odometry/share/fbot_visual_odometry/environment/ament_prefix_path.sh
+[0.888s] -- Symlinking: /home/ardra/visual_odom_ws/install/fbot_visual_odometry/share/fbot_visual_odometry/environment/ament_prefix_path.dsv
+[0.895s] -- Symlinking: /home/ardra/visual_odom_ws/install/fbot_visual_odometry/share/fbot_visual_odometry/environment/path.sh
+[0.903s] -- Symlinking: /home/ardra/visual_odom_ws/install/fbot_visual_odometry/share/fbot_visual_odometry/environment/path.dsv
+[0.913s] -- Symlinking: /home/ardra/visual_odom_ws/install/fbot_visual_odometry/share/fbot_visual_odometry/local_setup.bash
+[0.921s] -- Symlinking: /home/ardra/visual_odom_ws/install/fbot_visual_odometry/share/fbot_visual_odometry/local_setup.sh
+[0.929s] -- Symlinking: /home/ardra/visual_odom_ws/install/fbot_visual_odometry/share/fbot_visual_odometry/local_setup.zsh
+[0.938s] -- Symlinking: /home/ardra/visual_odom_ws/install/fbot_visual_odometry/share/fbot_visual_odometry/local_setup.dsv
+[0.949s] -- Symlinking: /home/ardra/visual_odom_ws/install/fbot_visual_odometry/share/fbot_visual_odometry/package.dsv
+[0.957s] -- Symlinking: /home/ardra/visual_odom_ws/install/fbot_visual_odometry/share/ament_index/resource_index/packages/fbot_visual_odometry
+[0.965s] -- Symlinking: /home/ardra/visual_odom_ws/install/fbot_visual_odometry/share/fbot_visual_odometry/cmake/fbot_visual_odometryConfig.cmake
+[0.974s] -- Symlinking: /home/ardra/visual_odom_ws/install/fbot_visual_odometry/share/fbot_visual_odometry/cmake/fbot_visual_odometryConfig-version.cmake
+[0.982s] -- Symlinking: /home/ardra/visual_odom_ws/install/fbot_visual_odometry/share/fbot_visual_odometry/package.xml
+[0.992s] Invoked command in '/home/ardra/visual_odom_ws/build/fbot_visual_odometry' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ardra/visual_odom_ws/build/fbot_visual_odometry

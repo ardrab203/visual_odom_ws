@@ -1,0 +1,1 @@
+/home/ardra/visual_odom_ws/build/fbot_visual_odometry/ament_cmake_environment_hooks/local_setup.zsh
